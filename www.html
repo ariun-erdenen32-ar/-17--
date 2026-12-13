@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <style>
+            body{
+                background-color: rgb(155, 198, 255);
+            }
+            a{
+                text-decoration: none;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+       Гараас k бүхэл тоо өгөгдсөн бол тоог урвуул</br>
+        <input type="number" id="too1"/>
+        <button onclick="u()">Click</button>
+        <p id="demo"></p>
+        <script>
+            function u(){
+                var k,a=0,s;
+                k=document.getElementById("too1").value;
+                k=parseInt(k);
+                while(k>0){
+                s=k%10;
+                a=a*10+s;
+                k=(k-s)/10;
+            }
+            document.getElementById("demo").innerHTML=a;
+        }
+        </script>
+        <li><a href="w.html">1-р бодлого</a></li>
+        <li><a href="ww.html">2-р бодлого</a></li>
+        <li><a href="www.html">3-р бодлого</a></li>
+    </body>
+</html>

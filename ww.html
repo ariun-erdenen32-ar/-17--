@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <style>
+            body{
+                background-color: rgb(141, 255, 255);
+            }
+            a{
+                text-decoration: none ;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол</br>
+        <input type="number" id="too"/>
+        <button onclick="yuwe()">Click</button>
+        <p id="demo"></p>
+        <script>
+            function yuwe(){
+                var b,i,s=0;
+                b=document.getElementById("too").value;
+                b=Number(b);
+                for(i=1;i<=b;i++){
+                    s=s+i;
+                }
+                document.getElementById("demo").innerHTML=s;
+            }
+        </script>
+        <li><a href="w.html">1-р бодлого</a></li>
+        <li><a href="ww.html">2-р бодлого</a></li>
+        <li><a href="www.html">3-р бодлого</a></li>
+        
+    </body>
+</html>

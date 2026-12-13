@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <style>
+            body{
+                background-color: rgb(147, 253, 216);
+            }
+            a{
+                text-decoration: none ;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        Гараас өгөгдсөн бүхэл тоо 23-тай тэнцүү эсэхийг ол.</br>
+        <input type="number" id="too1"/>
+        <button onclick="yu()">Click</button>
+        <p id="demo"></p>
+        <script>
+            function yu(){
+                var a;
+                a=document.getElementById("too1").value;
+                a=parseInt(a);
+                if(a==23){
+                    document.getElementById("demo").innerHTML="23-тай тэнцүү";
+                }
+                else{
+                    document.getElementById("demo").innerHTML="23-тай тэнцүү биш";
+                }
+            }
+        </script>
+        <li><a href="w.html">1-р бодлого</a></li>
+        <li><a href="ww.html">2-р бодлого</a></li>
+        <li><a href="www.html">3-р бодлого</a></li>
+        
+    </body>
+</html>
